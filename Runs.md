@@ -5,7 +5,7 @@
 * http://162.216.114.51/results_shiny?id=lhkyaf2ag6zb8eox8mmjkwmilupbjd3x + 30 FOIs ai vs chromHMM, ai bkg
 * http://162.216.114.51/results_shiny?id=taw4j8nw6gmvma22o4hgrjpfif4amdmq - DNase run, no cellspecific
 
-* http://162.216.114.51/results_shiny?id=eedsambb7fplmc3ovivmkycfloohh3l5 + big run, grweb_ENCODE (no DEGFS)
+* http://162.216.114.51/results_shiny?id=eedsambb7fplmc3ovivmkycfloohh3l5 + big run, grweb_ENCODE (no DEGFS, cell type appears but not refreshes)
 * http://162.216.114.51/results_shiny?id=v3pf5xhtgyfr64pegq65ougt04lzux0v + DNase run, no cellspecific grweb_DNAse
 * http://162.216.114.51/results_shiny?id=zf8mhjovvpnzjy74eaigc18m8r4zqt98 + big run, grweb_Histone1-2 (no DEGFS)
 * http://162.216.114.51/results_shiny?id=go4eyynnhs2scp7g4lyjeujtk57umaty + big run, grweb_Histone5-ChromSt1
