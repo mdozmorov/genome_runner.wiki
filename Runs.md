@@ -1,6 +1,6 @@
 http://162.216.114.51/results_shiny?id=6laqd7v4kjtje5tx8mne8hnyjm977nqv - small run, annot
 http://162.216.114.51/results_shiny?id=8fv2hytakt4vuwhvk4ftvwoxzorutg73 - one column run
-http://162.216.114.51/results_shiny?id=qnbjjq59qbbbqp04q0hjtk633epme1b7 - Spearman clustering breaks
+http://162.216.114.51/results_shiny?id=qnbjjq59qbbbqp04q0hjtk633epme1b7 - Spearman clustering breaks, incurable due to error at as.hclust(dend), line 474, Error: all(vapply(s, is.integer, NA)) is not TRUE
 
 http://162.216.114.51/results_shiny?id=lhkyaf2ag6zb8eox8mmjkwmilupbjd3x + 30 FOIs ai vs chromHMM, ai bkg
 http://162.216.114.51/results_shiny?id=go4eyynnhs2scp7g4lyjeujtk57umaty + 30 FOIs (no DEGFS) http://162.216.114.51/results_shiny?id=go4eyynnhs2scp7g4lyjeujtk57umaty
