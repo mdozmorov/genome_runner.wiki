@@ -1,20 +1,19 @@
-http://162.216.114.51/results_shiny?id=6laqd7v4kjtje5tx8mne8hnyjm977nqv - small run, annot
-http://162.216.114.51/results_shiny?id=8fv2hytakt4vuwhvk4ftvwoxzorutg73 - one column run
-http://162.216.114.51/results_shiny?id=qnbjjq59qbbbqp04q0hjtk633epme1b7 - Spearman clustering breaks, incurable due to error at as.hclust(dend), line 474, Error: all(vapply(s, is.integer, NA)) is not TRUE
+* http://162.216.114.51/results_shiny?id=6laqd7v4kjtje5tx8mne8hnyjm977nqv - small run, annot
+* http://162.216.114.51/results_shiny?id=8fv2hytakt4vuwhvk4ftvwoxzorutg73 - one column run
+* http://162.216.114.51/results_shiny?id=qnbjjq59qbbbqp04q0hjtk633epme1b7 - Spearman clustering breaks, incurable due to error at as.hclust(dend), line 474, Error: all(vapply(s, is.integer, NA)) is not TRUE
 
-http://162.216.114.51/results_shiny?id=lhkyaf2ag6zb8eox8mmjkwmilupbjd3x + 30 FOIs ai vs chromHMM, ai bkg
-http://162.216.114.51/results_shiny?id=go4eyynnhs2scp7g4lyjeujtk57umaty + 30 FOIs (no DEGFS) http://162.216.114.51/results_shiny?id=go4eyynnhs2scp7g4lyjeujtk57umaty
+* http://162.216.114.51/results_shiny?id=lhkyaf2ag6zb8eox8mmjkwmilupbjd3x + 30 FOIs ai vs chromHMM, ai bkg
 
-http://162.216.114.51/results_shiny?id=taw4j8nw6gmvma22o4hgrjpfif4amdmq - DNase run, no cellspecific
-http://162.216.114.51/results_shiny?id=v3pf5xhtgyfr64pegq65ougt04lzux0v + DNase run, no cellspecific grweb_DNAse
+* http://162.216.114.51/results_shiny?id=taw4j8nw6gmvma22o4hgrjpfif4amdmq - DNase run, no cellspecific
+* http://162.216.114.51/results_shiny?id=v3pf5xhtgyfr64pegq65ougt04lzux0v + DNase run, no cellspecific grweb_DNAse
 
-http://162.216.114.51/results_shiny?id=eedsambb7fplmc3ovivmkycfloohh3l5 + big run, grweb_ENCODE (no DEGFS)
-http://162.216.114.51/results_shiny?id=go4eyynnhs2scp7g4lyjeujtk57umaty + big run, Roadmap Histone 5, ChrSt 1
-http://162.216.114.51/results_shiny?id=zf8mhjovvpnzjy74eaigc18m8r4zqt98 + big run, grweb_Histone1-2
+* http://162.216.114.51/results_shiny?id=eedsambb7fplmc3ovivmkycfloohh3l5 + big run, grweb_ENCODE (no DEGFS)
+* http://162.216.114.51/results_shiny?id=go4eyynnhs2scp7g4lyjeujtk57umaty + big run, Roadmap Histone 5, ChrSt 1
+* http://162.216.114.51/results_shiny?id=zf8mhjovvpnzjy74eaigc18m8r4zqt98 + big run, grweb_Histone1-2
 
-http://162.216.114.51/results_shiny?id=a5bsye47utjprys85ar1dp60sf2daph9 - incomplete but working Roadmap Histone 3, 4
-http://162.216.114.51/results_shiny?id=0ilekwg75sncrogjk2a4trlhf42w296m - incomplete and broken Roadmap ChrSt 2,3
-http://162.216.114.51/results_shiny?id=xevr95uzjwyfrov3wzhdwv8ubrnr0ots - Broke Roadmap Histone 3,4
-http://162.216.114.51/results_shiny?id=qhaek64o6u8qz3g517o8yb2xi05t3m92 - broken Very big run
+* http://162.216.114.51/results_shiny?id=a5bsye47utjprys85ar1dp60sf2daph9 - incomplete but working Roadmap Histone 3, 4
+* http://162.216.114.51/results_shiny?id=0ilekwg75sncrogjk2a4trlhf42w296m - incomplete and broken Roadmap ChrSt 2,3
+* http://162.216.114.51/results_shiny?id=xevr95uzjwyfrov3wzhdwv8ubrnr0ots - Broke Roadmap Histone 3,4
+* http://162.216.114.51/results_shiny?id=qhaek64o6u8qz3g517o8yb2xi05t3m92 - broken Very big run
 
 
