@@ -3,13 +3,12 @@
 * http://162.216.114.51/results_shiny?id=qnbjjq59qbbbqp04q0hjtk633epme1b7 - Spearman clustering breaks, incurable due to error at as.hclust(dend), line 474, Error: all(vapply(s, is.integer, NA)) is not TRUE
 
 * http://162.216.114.51/results_shiny?id=lhkyaf2ag6zb8eox8mmjkwmilupbjd3x + 30 FOIs ai vs chromHMM, ai bkg
-
 * http://162.216.114.51/results_shiny?id=taw4j8nw6gmvma22o4hgrjpfif4amdmq - DNase run, no cellspecific
-* http://162.216.114.51/results_shiny?id=v3pf5xhtgyfr64pegq65ougt04lzux0v + DNase run, no cellspecific grweb_DNAse
 
 * http://162.216.114.51/results_shiny?id=eedsambb7fplmc3ovivmkycfloohh3l5 + big run, grweb_ENCODE (no DEGFS)
-* http://162.216.114.51/results_shiny?id=go4eyynnhs2scp7g4lyjeujtk57umaty + big run, Roadmap Histone 5, ChrSt 1
+* http://162.216.114.51/results_shiny?id=v3pf5xhtgyfr64pegq65ougt04lzux0v + DNase run, no cellspecific grweb_DNAse
 * http://162.216.114.51/results_shiny?id=zf8mhjovvpnzjy74eaigc18m8r4zqt98 + big run, grweb_Histone1-2
+* http://162.216.114.51/results_shiny?id=go4eyynnhs2scp7g4lyjeujtk57umaty + big run, grweb_Histone5-ChromSt1
 * http://162.216.114.51/result?id=8v0uhjp62o1blunrrqs2njpl5fmcag8q - running, big run, grweb_Histone3
 * http://162.216.114.51/result?id=yhigs2hxwg08czh5zxa3ek5r4f7tsa2d - running, big run, grweb_Histone4
 
