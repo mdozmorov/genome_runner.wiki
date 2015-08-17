@@ -9,10 +9,10 @@
 * http://162.216.114.51/results_shiny?id=v3pf5xhtgyfr64pegq65ougt04lzux0v + DNase run, no cellspecific grweb_DNAse
 * http://162.216.114.51/results_shiny?id=zf8mhjovvpnzjy74eaigc18m8r4zqt98 + big run, grweb_Histone1-2 (no DEGFS)
 * http://162.216.114.51/results_shiny?id=go4eyynnhs2scp7g4lyjeujtk57umaty + big run, grweb_Histone5-ChromSt1
-* http://162.216.114.51/result?id=8v0uhjp62o1blunrrqs2njpl5fmcag8q - running, big run, grweb_Histone3
-* http://162.216.114.51/result?id=yhigs2hxwg08czh5zxa3ek5r4f7tsa2d - running, big run, grweb_Histone4
-* http://162.216.114.51/result?id=78wlv43pb9v9t45yzq34tosoy20clrio - big run, grweb_Roadmap (no enrichment tables, no DEGFS)
-
+* http://162.216.114.51/result?id=8v0uhjp62o1blunrrqs2njpl5fmcag8q - big run, grweb_Histone3 (no DEGFS)
+* http://162.216.114.51/result?id=yhigs2hxwg08czh5zxa3ek5r4f7tsa2d - big run, grweb_Histone4 (no DEGFS)
+* http://162.216.114.51/result?id=78wlv43pb9v9t45yzq34tosoy20clrio - big run, grweb_Roadmap (no enrichment tables, no DEGFS, no cellspecific)
+* http://www.integrativegenomics.org/result?id=ey6zzmizv8wblt0spzf9sfg7gx6sk4z7 - big run, 39 ai vs. chromStates25 + annotation
 
 * http://162.216.114.51/results_shiny?id=a5bsye47utjprys85ar1dp60sf2daph9 - incomplete but working Roadmap Histone 3, 4
 * http://162.216.114.51/results_shiny?id=0ilekwg75sncrogjk2a4trlhf42w296m - incomplete and broken Roadmap ChrSt 2,3
