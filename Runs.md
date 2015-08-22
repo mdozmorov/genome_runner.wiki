@@ -19,4 +19,16 @@
 * http://162.216.114.51/results_shiny?id=xevr95uzjwyfrov3wzhdwv8ubrnr0ots - Broke Roadmap Histone 3,4
 * http://162.216.114.51/results_shiny?id=qhaek64o6u8qz3g517o8yb2xi05t3m92 - broken Very big run
 
+----
+# Runs of 39 diseases
 
+* http://162.216.114.51/result?id=2nbcfjbl6i8fr690grhpt4ek5satod93 - encHistone
+* http://162.216.114.51/result?id=c7kz8zdfk262ymy73jccwabu2hjqd8we - encTFBS_cellspecific
+* http://162.216.114.51/result?id=gq4wav6wixsx25vunrhe9wdyvsrg18yt - encBroadHMM
+* http://162.216.114.51/result?id=hys07x21jflq00xdd1eukdb96myjnukt - encChromhmm
+* http://162.216.114.51/result?id=vlx2kuvcdry55e5rm0gm0n3fxu4hixul - encCombined + annot
+* http://162.216.114.51/result?id=vlx2kuvcdry55e5rm0gm0n3fxu4hixul - encSegway + annot
+* http://162.216.114.51/result?id=xx313fbdu8r85tado3h7lqcyd0hmmaaz - roadmapHistone + annot
+* http://162.216.114.51/result?id=qn3ejuejzgw5n3guoery3tjipbndon9g - roadmapChromStates15 + annot
+* http://162.216.114.51/result?id=6hs29i9gdmxl1f608hzrye3b8fmfxgez - roadmapChromStates18 + annot
+* roadmapChromStates25 + annot
