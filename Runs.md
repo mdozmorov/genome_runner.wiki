@@ -22,9 +22,9 @@
 ----
 # Runs of 39 diseases
 
-* http://162.216.114.51/result?id=2nbcfjbl6i8fr690grhpt4ek5satod93 - encHistone
-* http://162.216.114.51/result?id=c7kz8zdfk262ymy73jccwabu2hjqd8we - encTFBS_cellspecific
-* http://162.216.114.51/result?id=gq4wav6wixsx25vunrhe9wdyvsrg18yt - encBroadHMM
+* http://162.216.114.51/result?id=2nbcfjbl6i8fr690grhpt4ek5satod93 - encHistone (no DEGFS)
+* http://162.216.114.51/result?id=c7kz8zdfk262ymy73jccwabu2hjqd8we - encTFBS_cellspecific (no DEGFS, enrichment tables, cellspecific)
+* http://162.216.114.51/result?id=gq4wav6wixsx25vunrhe9wdyvsrg18yt - encBroadHMM (no DEGFS)
 * http://162.216.114.51/result?id=hys07x21jflq00xdd1eukdb96myjnukt - encChromhmm
 * http://162.216.114.51/result?id=vlx2kuvcdry55e5rm0gm0n3fxu4hixul - encCombined + annot
 * http://162.216.114.51/result?id=vlx2kuvcdry55e5rm0gm0n3fxu4hixul - encSegway + annot
