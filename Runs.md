@@ -39,4 +39,6 @@
 
 ## Misc tests
 
-* http://162.216.114.51/results_shiny?id=t3oa9iooh0mt2krj1howm5y16is6ui2i - Two FOIs, progress bar never stops on "Regulatory similarity heatmap" and the following tabs
+* http://162.216.114.51/results_shiny?id=t3oa9iooh0mt2krj1howm5y16is6ui2i - Two FOIs, progress bar never stops on "Regulatory similarity heatmap" (need at least 3 FOIs) and the following tabs
+* http://162.216.114.51/results_shiny?id=kezwha40nkz946wb6py7xagqlprsfgfq - Three FOIs, progress bar never stops on "Regulatory similarity heatmap" (need at least 5 GFs) and the following tabs
+* http://162.216.114.51/results_shiny?id=py4rdowe2jhj90jd9y1sy4c0gsz7t9bj - Three FOIs, "Regulatory similarity heatmap" shows but progress bar never stops.
