@@ -36,3 +36,7 @@
 ## OR corrected
 
 * http://162.216.114.51/result?id=jp2j633uvobkq8tsjp0rg50kp0c9o8m5 - encHistoneTier1 + annot
+
+## Misc tests
+
+* http://162.216.114.51/results_shiny?id=t3oa9iooh0mt2krj1howm5y16is6ui2i - Two FOIs, progress bar never stops on "Regulatory similarity heatmap" and the following tabs
