@@ -1,3 +1,7 @@
+* http://www.integrativegenomics.org/results_shiny?id=example1 - default single-column data vs. encHistone
+* http://www.integrativegenomics.org/result?id=t7ts30kx01afdgpej6cy3josnhjvbwne - default multiple data vs. RoadmapHistone
+
+
 * http://162.216.114.51/results_shiny?id=6laqd7v4kjtje5tx8mne8hnyjm977nqv - small run, annot
 * http://162.216.114.51/results_shiny?id=8fv2hytakt4vuwhvk4ftvwoxzorutg73 - one column run
 * http://162.216.114.51/results_shiny?id=qnbjjq59qbbbqp04q0hjtk633epme1b7 - Spearman clustering breaks, incurable due to error at as.hclust(dend), line 474, Error: all(vapply(s, is.integer, NA)) is not TRUE
