@@ -1,5 +1,5 @@
 * http://www.integrativegenomics.org/results_shiny?id=example1 - default single-column data vs. encHistone
-* http://www.integrativegenomics.org/result?id=t7ts30kx01afdgpej6cy3josnhjvbwne - default multiple data vs. RoadmapHistone
+* http://www.integrativegenomics.org/result?id=example2 - default multiple data vs. RoadmapHistone
 
 
 * http://162.216.114.51/results_shiny?id=6laqd7v4kjtje5tx8mne8hnyjm977nqv - small run, annot
