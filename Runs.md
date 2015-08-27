@@ -3,7 +3,7 @@
 * http://www.integrativegenomics.org/results_shiny?id=y2srxoce5snn91r46ewk93tugjeuhwtf - 39 diseases, encHistone (DEGFS chokes)
 * http://www.integrativegenomics.org/result?id=g601ldvc5fixnwq2dmznkdiir9pf26jk - 39 diseases, encDNase
 * http://www.integrativegenomics.org/result?id=tmu7k4vampdx4ea3ervd0xst1a8dxgo9 - 39 diseases, roadmapHistone_bPk
-* http://www.integrativegenomics.org/result?id=ihigxr7u7gn4u5kvqybeq6ya3oqsqezq - 39 diseases, encBroadHmm
+* http://www.integrativegenomics.org/result?id=ihigxr7u7gn4u5kvqybeq6ya3oqsqezq - 39 diseases, encBroadHmm (DEGFS chokes)
 
 _____
 ### Old, not used
