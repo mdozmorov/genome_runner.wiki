@@ -1,7 +1,11 @@
 * http://www.integrativegenomics.org/results_shiny?id=example1 - default single-column data vs. encHistone
 * http://www.integrativegenomics.org/result?id=example2 - default multiple data vs. RoadmapHistone
+* http://www.integrativegenomics.org/results_shiny?id=y2srxoce5snn91r46ewk93tugjeuhwtf - 39 diseases, encHistone (DEGFS chokes)
+* http://www.integrativegenomics.org/result?id=g601ldvc5fixnwq2dmznkdiir9pf26jk - 39 diseases, encDNase
+* http://www.integrativegenomics.org/result?id=tmu7k4vampdx4ea3ervd0xst1a8dxgo9 - 39 diseases, roadmapHistone_bPk
 
-
+_____
+### Old, not used
 * http://162.216.114.51/results_shiny?id=6laqd7v4kjtje5tx8mne8hnyjm977nqv - small run, annot
 * http://162.216.114.51/results_shiny?id=8fv2hytakt4vuwhvk4ftvwoxzorutg73 - one column run
 * http://162.216.114.51/results_shiny?id=qnbjjq59qbbbqp04q0hjtk633epme1b7 - Spearman clustering breaks, incurable due to error at as.hclust(dend), line 474, Error: all(vapply(s, is.integer, NA)) is not TRUE
