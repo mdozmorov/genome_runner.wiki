@@ -16,7 +16,7 @@
 * http://www.integrativegenomics.org/results_shiny?id=roadmapHistone_gPk-imputed (DEGFS chokes) (Complete, but errors in gr_log.txt)
 * http://www.integrativegenomics.org/results_shiny?id=roadmapHistone_gPk-processed (DEGFS chokes) (Complete, but errors in gr_log.txt)
 * http://www.integrativegenomics.org/results_shiny?id=roadmapHistone_nPk-imputed (crashed)
-* http://www.integrativegenomics.org/result?id=mok7p9fho85cx42vz61tlqwr16a095wz - re-running roadmapHistone_nPk-imputed
+* http://www.integrativegenomics.org/result?id=roadmapHistone_nPk-imputed-A (DEGFS chokes) (Complete, but errors in gr_log.txt)
 * http://www.integrativegenomics.org/results_shiny?id=roadmapHistone_nPk-processed (crashed)
 * http://www.integrativegenomics.org/results_shiny?id=roadmapHistone_nPk-processed-A (DEGFS chokes) (Complete, but errors in gr_log.txt)
 * http://www.integrativegenomics.org/results_shiny?id=roadmapChrom15 (strange results, multiple crashes)
@@ -30,7 +30,7 @@ _____
 
 ### Misc tests
 * http://www.integrativegenomics.org/result?id=zjlfhw02z2nb671dec5ymf3xqr0v1ij8 - 4 diseases vs. all Cistrome, snp142Common
-* http://www.integrativegenomics.org/result?id=3f3l9gdwahhytk1bhlrdm66q1mve2tkr - 4 diseases vs. all Fantom, snp142Common
+* http://www.integrativegenomics.org/result?id=allFantom - 4 diseases vs. all Fantom, snp142Common
 
 _____
 
