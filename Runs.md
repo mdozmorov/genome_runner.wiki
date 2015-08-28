@@ -2,27 +2,28 @@
 
 * http://www.integrativegenomics.org/results_shiny?id=example1 - default single-column data vs. encHistone
 * http://www.integrativegenomics.org/result?id=example2 - default multiple data vs. RoadmapHistone
+
+* http://www.integrativegenomics.org/results_shiny?id=encDNase - OK
 * http://www.integrativegenomics.org/results_shiny?id=encHistone (DEGFS chokes) (Complete, but errors in gr_log.txt)
-* http://www.integrativegenomics.org/result?id=encDNase
-* http://www.integrativegenomics.org/result?id=roadmapHistone_bPk
-* http://www.integrativegenomics.org/result?id=encBroadHmm (DEGFS chokes)
-* http://www.integrativegenomics.org/result?id=encTFBS_cellspecific (DEGFS chokes) (Complete, but errors in gr_log.txt)
-* http://www.integrativegenomics.org/result?id=encTFBS_clustered (Complete, but errors in gr_log.txt)
-* http://www.integrativegenomics.org/result?id=encChromHmm (DEGFS chokes) (Complete, but errors in gr_log.txt)
-* http://www.integrativegenomics.org/result?id=encChromCombined (Complete, but errors in gr_log.txt)
-* http://www.integrativegenomics.org/result?id=encSegway (DEGFS chokes) (Complete, but errors in gr_log.txt)
-* http://www.integrativegenomics.org/result?id=roadmapDNase_bPk (Complete, but errors in gr_log.txt)
-* http://www.integrativegenomics.org/result?id=roadmapHistone_gPk-imputed (DEGFS stalls on activated progress bar, then nothing, even download, doesn't work. Or, it chokes as others) (Complete, but errors in gr_log.txt)
-* http://www.integrativegenomics.org/result?id=b42zpgjxnupgl50wvxtzqy06hbnqo9yt - roadmapHistone_gPk-processed (DEGFS chokes)
-* http://www.integrativegenomics.org/result?id=roadmapHistone_nPk-imputed (crashed)
+* http://www.integrativegenomics.org/results_shiny?id=roadmapHistone_bPk
+* http://www.integrativegenomics.org/results_shiny?id=encBroadHmm (DEGFS chokes)
+* http://www.integrativegenomics.org/results_shiny?id=encTFBS_cellspecific (DEGFS chokes) (Complete, but errors in gr_log.txt)
+* http://www.integrativegenomics.org/results_shiny?id=encTFBS_clustered (Complete, but errors in gr_log.txt)
+* http://www.integrativegenomics.org/results_shiny?id=encChromHmm (DEGFS chokes) (Complete, but errors in gr_log.txt)
+* http://www.integrativegenomics.org/results_shiny?id=encChromCombined (Complete, but errors in gr_log.txt)
+* http://www.integrativegenomics.org/results_shiny?id=encSegway (DEGFS chokes) (Complete, but errors in gr_log.txt)
+* http://www.integrativegenomics.org/results_shiny?id=roadmapDNase_bPk (Complete, but errors in gr_log.txt)
+* http://www.integrativegenomics.org/results_shiny?id=roadmapHistone_gPk-imputed (DEGFS stalls on activated progress bar, then nothing, even download, doesn't work. Or, it chokes as others) (Complete, but errors in gr_log.txt)
+* http://www.integrativegenomics.org/results_shiny?id=b42zpgjxnupgl50wvxtzqy06hbnqo9yt - roadmapHistone_gPk-processed (DEGFS chokes)
+* http://www.integrativegenomics.org/results_shiny?id=roadmapHistone_nPk-imputed (crashed)
 * http://www.integrativegenomics.org/result?id=mok7p9fho85cx42vz61tlqwr16a095wz - re-running roadmapHistone_nPk-imputed
-* http://www.integrativegenomics.org/result?id=roadmapHistone_nPk-processed (crashed)
-* http://www.integrativegenomics.org/result?id=ci5rblk5sbegb6j7demmsmqdgljd2ac7 - re-running roadmapHistone_nPk-processed 
-* http://www.integrativegenomics.org/result?id=roadmapChrom15 (strange results, multiple crashes)
+* http://www.integrativegenomics.org/results_shiny?id=roadmapHistone_nPk-processed (crashed)
+* http://www.integrativegenomics.org/results_shiny?id=ci5rblk5sbegb6j7demmsmqdgljd2ac7 - re-running roadmapHistone_nPk-processed 
+* http://www.integrativegenomics.org/results_shiny?id=roadmapChrom15 (strange results, multiple crashes)
 * http://www.integrativegenomics.org/result?id=igibqnyrxv1xuagjcxxs4v75byujplxt - re-running roadmapChrom15
-* http://www.integrativegenomics.org/result?id=roadmapChrom18 (crashed)
+* http://www.integrativegenomics.org/results_shiny?id=roadmapChrom18 (crashed)
 * http://www.integrativegenomics.org/result?id=d4f2uecf1toipe3avwza7gwcmtolvav0 - re-running roadmapChrom18
-* http://www.integrativegenomics.org/result?id=roadmapChrom25 (DEGFS stalls on activated progress bar, then nothing, even download, doesn't work. Or, it chokes as others) (strange results, multiple crashes. Some GFs are not run)
+* http://www.integrativegenomics.org/results_shiny?id=roadmapChrom25 (DEGFS stalls on activated progress bar, then nothing, even download, doesn't work. Or, it chokes as others) (strange results, multiple crashes. Some GFs are not run)
 
 
 _____
