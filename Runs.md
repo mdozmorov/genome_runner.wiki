@@ -29,14 +29,15 @@
 _____
 
 ### Misc tests
+* http://www.integrativegenomics.org/result?id=utk9pg87b6hke1wa93rut2t51el3hdlu 4 diseases vs all Cistrome, ai bkg
 * http://www.integrativegenomics.org/result?id=allCistrome - 4 diseases vs. all Cistrome, snp142Common
 * http://www.integrativegenomics.org/result?id=allFantom - 4 diseases vs. all Fantom, snp142Common
 
 
 ### BC
-* http://www.integrativegenomics.org/result?id=zzsbwmg9hwin8ubbv1w4mhxj7vkog0yw - grweb_DMR-global_vs_encTFBS_clustered_bkgalldmrs
-* http://www.integrativegenomics.org/result?id=iy8dczvebm20ulxda7ng2a6lljbmqavh - grweb_DMR-global_vs_roadmapHistoneBlood_bkgalldmrs
-* http://www.integrativegenomics.org/result?id=i2i7ddtx949cs9ovaebwv1758ox3ejr1 - grweb_DMR-global_vs_roadmapChrom25Blood_bkgalldmrs
+* http://www.integrativegenomics.org/result?id=grweb_DMR-global_vs_encTFBS_clustered_bkgalldmrs
+* http://www.integrativegenomics.org/result?id=grweb_DMR-global_vs_roadmapHistoneBlood_bkgalldmrs
+* http://www.integrativegenomics.org/result?id=grweb_DMR-global_vs_roadmapChrom25Blood_bkgalldmrs
 
 
 _____
