@@ -6,18 +6,27 @@
 * http://www.integrativegenomics.org/result?id=ihigxr7u7gn4u5kvqybeq6ya3oqsqezq - 39 diseases, encBroadHmm (DEGFS chokes)
 * http://www.integrativegenomics.org/result?id=1bassv6rj0n1splxfpekovl334rv2fis - 39 diseases, encTFBS_cellspecific (DEGFS chokes)
 * http://www.integrativegenomics.org/result?id=vlyxj9y3ryurs98ocn5d5skume6ncz1f - 39 diseases, encTFBS_clustered
-* http://www.integrativegenomics.org/result?id=f7esifmp0v7jfn0cvxos9d9tw2cmni0d - 39 diseases, encChromHmm
+* http://www.integrativegenomics.org/result?id=f7esifmp0v7jfn0cvxos9d9tw2cmni0d - 39 diseases, encChromHmm (DEGFS chokes)
 * http://www.integrativegenomics.org/result?id=1b1n4akdd0q3ehdsghzbmbb8u4uyic0m - 39 diseases, encChromCombined
-* http://www.integrativegenomics.org/result?id=61x06kzctv1jndsz1wka343zoiqfen4p - 39 diseases, encSegway
+* http://www.integrativegenomics.org/result?id=61x06kzctv1jndsz1wka343zoiqfen4p - 39 diseases, encSegway (DEGFS chokes)
 * http://www.integrativegenomics.org/result?id=7l68dlxk853e1idc7jstvxb6gnv73ruc - roadmapDNase_bPk
-* http://www.integrativegenomics.org/result?id=5n6sjrzlvoigbg1qnxifzk7mp5k96fja - roadmapHistone_gPk-imputed
-* http://www.integrativegenomics.org/result?id=b42zpgjxnupgl50wvxtzqy06hbnqo9yt - roadmapHistone_gPk-processed
-* http://www.integrativegenomics.org/result?id=tso54mlx292jie1fg1ijoe80f0eovaz6 - roadmapHistone_nPk-imputed
-* http://www.integrativegenomics.org/result?id=afojl8unnnd3gcythad1ots1dx7bej65 - roadmapHistone_nPk-processed
-* http://www.integrativegenomics.org/result?id=pw9d9rkucy2i811ju3fblqagnaf9phr9 - roadmapChrom15
-* http://www.integrativegenomics.org/result?id=x4sg6907gnt5okopt06dpo4ovtfkvdbq - roadmapChrom18
-* http://www.integrativegenomics.org/result?id=bihepq3sr9zc606b5p89q27xnkxhgbl1 - roadmapChrom25
+* http://www.integrativegenomics.org/result?id=5n6sjrzlvoigbg1qnxifzk7mp5k96fja - roadmapHistone_gPk-imputed (DEGFS stalls on activated progress bar, then nothing, even download, doesn't work. Or, it chokes as others)
+* http://www.integrativegenomics.org/result?id=b42zpgjxnupgl50wvxtzqy06hbnqo9yt - roadmapHistone_gPk-processed (DEGFS chokes)
+* http://www.integrativegenomics.org/result?id=tso54mlx292jie1fg1ijoe80f0eovaz6 - roadmapHistone_nPk-imputed (crashed)
+* http://www.integrativegenomics.org/result?id=mok7p9fho85cx42vz61tlqwr16a095wz - re-running roadmapHistone_nPk-imputed
+* http://www.integrativegenomics.org/result?id=afojl8unnnd3gcythad1ots1dx7bej65 - roadmapHistone_nPk-processed (crashed)
+* http://www.integrativegenomics.org/result?id=ci5rblk5sbegb6j7demmsmqdgljd2ac7  re-running roadmapHistone_nPk-processed 
+* http://www.integrativegenomics.org/result?id=pw9d9rkucy2i811ju3fblqagnaf9phr9 - roadmapChrom15 (strange results, multiple crashes)
+* http://www.integrativegenomics.org/result?id=igibqnyrxv1xuagjcxxs4v75byujplxt - re-running roadmapChrom15
+* http://www.integrativegenomics.org/result?id=x4sg6907gnt5okopt06dpo4ovtfkvdbq - roadmapChrom18 (crashed)
+* http://www.integrativegenomics.org/result?id=d4f2uecf1toipe3avwza7gwcmtolvav0 - re-running roadmapChrom18
+* http://www.integrativegenomics.org/result?id=bihepq3sr9zc606b5p89q27xnkxhgbl1 - roadmapChrom25 (DEGFS stalls on activated progress bar, then nothing, even download, doesn't work. Or, it chokes as others)
 
+
+_____
+### Misc tests
+* http://www.integrativegenomics.org/result?id=zjlfhw02z2nb671dec5ymf3xqr0v1ij8 - 4 diseases vs. all Cistrome, snp142Common
+* http://www.integrativegenomics.org/result?id=3f3l9gdwahhytk1bhlrdm66q1mve2tkr - 4 diseases vs. all Fantom, snp142Common
 _____
 ### Old, not used
 * http://162.216.114.51/results_shiny?id=6laqd7v4kjtje5tx8mne8hnyjm977nqv - small run, annot
