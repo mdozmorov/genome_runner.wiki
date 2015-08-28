@@ -29,7 +29,7 @@
 _____
 
 ### Misc tests
-* http://www.integrativegenomics.org/result?id=zjlfhw02z2nb671dec5ymf3xqr0v1ij8 - 4 diseases vs. all Cistrome, snp142Common
+* http://www.integrativegenomics.org/result?id=allCistrome - 4 diseases vs. all Cistrome, snp142Common
 * http://www.integrativegenomics.org/result?id=allFantom - 4 diseases vs. all Fantom, snp142Common
 
 _____
