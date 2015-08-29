@@ -5,6 +5,7 @@
 
 * http://www.integrativegenomics.org/results_shiny?id=encDNase - OK
 * http://www.integrativegenomics.org/results_shiny?id=encHistone (DEGFS chokes) (Complete, but errors in gr_log.txt)
+* http://www.integrativegenomics.org/result?id=c63brwsag8qhrjcs1cxvnosudlv2x56l - encHistone-A
 * http://www.integrativegenomics.org/results_shiny?id=encTFBS_cellspecific (DEGFS chokes) (Complete, but errors in gr_log.txt)
 * http://www.integrativegenomics.org/results_shiny?id=encTFBS_clustered (Complete, but errors in gr_log.txt)
 * http://www.integrativegenomics.org/results_shiny?id=encBroadHmm - OK (DEGFS chokes)
@@ -29,7 +30,7 @@
 _____
 
 ### Misc tests
-* http://www.integrativegenomics.org/result?id=utk9pg87b6hke1wa93rut2t51el3hdlu 4 diseases vs all Cistrome, ai bkg
+* http://www.integrativegenomics.org/result?id=allCistromeai 4 diseases vs all Cistrome, ai bkg
 * http://www.integrativegenomics.org/result?id=allCistrome - 4 diseases vs. all Cistrome, snp142Common
 * http://www.integrativegenomics.org/result?id=allFantom - 4 diseases vs. all Fantom, snp142Common
 
