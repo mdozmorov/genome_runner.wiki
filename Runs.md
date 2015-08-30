@@ -7,9 +7,12 @@
 * http://www.integrativegenomics.org/results_shiny?id=encHistone (DEGFS chokes) (Complete, but errors in gr_log.txt)
 * http://www.integrativegenomics.org/result?id=c63brwsag8qhrjcs1cxvnosudlv2x56l - encHistone-A
 * http://www.integrativegenomics.org/results_shiny?id=encTFBS_cellspecific (DEGFS chokes) (Complete, but errors in gr_log.txt)
+* http://www.integrativegenomics.org/results_shiny?id=6aolcst8ysdj6wj99bq12u5lrk7wzaq1 - encTFBS_cellspecific-A
 * http://www.integrativegenomics.org/results_shiny?id=encTFBS_clustered (Complete, but errors in gr_log.txt)
+* http://www.integrativegenomics.org/result?id=pbq9bgyd0yttryd0mpyogqoafmtmhhmh - encTFBS_clustered-A
 * http://www.integrativegenomics.org/results_shiny?id=encBroadHmm - OK (DEGFS chokes)
 * http://www.integrativegenomics.org/results_shiny?id=encChromHmm (DEGFS chokes) (Complete, but errors in gr_log.txt)
+* http://www.integrativegenomics.org/result?id=lo8bc3n47mih28mrx2ljhzzeso4twcgw - encChromHmm-A
 * http://www.integrativegenomics.org/results_shiny?id=encChromCombined (Complete, but errors in gr_log.txt)
 * http://www.integrativegenomics.org/results_shiny?id=encSegway (DEGFS chokes) (Complete, but errors in gr_log.txt)
 * http://www.integrativegenomics.org/results_shiny?id=roadmapDNase_bPk (Complete, but errors in gr_log.txt)
