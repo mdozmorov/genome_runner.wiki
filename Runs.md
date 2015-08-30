@@ -14,11 +14,16 @@
 * http://www.integrativegenomics.org/results_shiny?id=encChromHmm (DEGFS chokes) (Complete, but errors in gr_log.txt)
 * http://www.integrativegenomics.org/result?id=lo8bc3n47mih28mrx2ljhzzeso4twcgw - encChromHmm-A
 * http://www.integrativegenomics.org/results_shiny?id=encChromCombined (Complete, but errors in gr_log.txt)
+* http://www.integrativegenomics.org/result?id=mnl74gzcjk5l2ox9cwly3mira3i1hzoq - encChromCombined-A
 * http://www.integrativegenomics.org/results_shiny?id=encSegway (DEGFS chokes) (Complete, but errors in gr_log.txt)
+* http://www.integrativegenomics.org/result?id=qmuyfsbcqz5jc3d1h7rw22hmez6soya3 - encSegway-A
 * http://www.integrativegenomics.org/results_shiny?id=roadmapDNase_bPk (Complete, but errors in gr_log.txt)
+* http://www.integrativegenomics.org/result?id=uqw882idmt6cu65gtaglh2z03ffckf4w - roadmapDNase_bPk-A
 * http://www.integrativegenomics.org/results_shiny?id=roadmapHistone_bPk - OK
 * http://www.integrativegenomics.org/results_shiny?id=roadmapHistone_gPk-imputed (DEGFS chokes) (Complete, but errors in gr_log.txt)
+* http://www.integrativegenomics.org/result?id=jqpfe9aomglf05nz65v5dkqe9nv5pe5u - roadmapHistone_gPk-imputed-A
 * http://www.integrativegenomics.org/results_shiny?id=roadmapHistone_gPk-processed (DEGFS chokes) (Complete, but errors in gr_log.txt)
+* http://www.integrativegenomics.org/result?id=do2e9wsk4je9g5tf3e02u5jd5i2k6rhn - roadmapHistone_gPk-processed-A
 * http://www.integrativegenomics.org/results_shiny?id=roadmapHistone_nPk-imputed (crashed)
 * http://www.integrativegenomics.org/result?id=roadmapHistone_nPk-imputed-A (DEGFS chokes) (Complete, but errors in gr_log.txt)
 * http://www.integrativegenomics.org/results_shiny?id=roadmapHistone_nPk-processed (crashed)
