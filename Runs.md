@@ -27,11 +27,13 @@
 * http://www.integrativegenomics.org/results_shiny?id=roadmapHistone_nPk-imputed (crashed)
 * http://www.integrativegenomics.org/result?id=1nvz8ma4ojk67bezoed3dmof4gu17ecb - roadmapHistone_nPk-imputed-A
 * http://www.integrativegenomics.org/results_shiny?id=roadmapHistone_nPk-processed (crashed)
-* 
+* http://www.integrativegenomics.org/result?id=roadmapHistone_nPk-processed-A
 * http://www.integrativegenomics.org/results_shiny?id=roadmapChrom15 (strange results, multiple crashes)
-* 
-* http://www.integrativegenomics.org/result?id=roadmapChrom15-A (DEGFS chokes) (Complete, but errors in gr_log.txt)
+
+* http://www.integrativegenomics.org/result?id=iwnud2pj5dw4tngajizxufshhk4y6pd1 - roadmapChrom15-A
+
 * http://www.integrativegenomics.org/results_shiny?id=roadmapChrom18 (crashed)
+*
 * http://www.integrativegenomics.org/result?id=roadmapChrom18-A  (DEGFS chokes) (Complete, but errors in gr_log.txt)
 * http://www.integrativegenomics.org/results_shiny?id=roadmapChrom25 (DEGFS stalls on activated progress bar, then nothing, even download, doesn't work. Or, it chokes as others) (strange results, multiple crashes. Some GFs are not run)
 
@@ -48,6 +50,9 @@ _____
 * http://www.integrativegenomics.org/result?id=grweb_DMR-global_vs_encTFBS_clustered_bkgalldmrs
 * http://www.integrativegenomics.org/result?id=grweb_DMR-global_vs_roadmapHistoneBlood_bkgalldmrs
 * http://www.integrativegenomics.org/result?id=grweb_DMR-global_vs_roadmapChrom25Blood_bkgalldmrs
+* http://www.integrativegenomics.org/result?id=grweb_DMR-global_vs_encTFBS_cellspecific_bkgalldmrs
+
+
 
 
 _____
