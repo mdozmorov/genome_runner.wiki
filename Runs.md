@@ -32,6 +32,7 @@
 * http://www.integrativegenomics.org/result?id=roadmapChrom15-A
 * http://www.integrativegenomics.org/results_shiny?id=roadmapChrom18 (crashed)
 * http://www.integrativegenomics.org/result?id=roadmapChrom18-A (Errors)
+* http://www.integrativegenomics.org/result?id=6kcw3dde27x181yrrr11c506a6r0mhe9
 * http://www.integrativegenomics.org/results_shiny?id=roadmapChrom25 (DEGFS stalls on activated progress bar, then nothing, even download, doesn't work. Or, it chokes as others) (strange results, multiple crashes. Some GFs are not run)
 * http://www.integrativegenomics.org/result?id=roadmapChrom25-A
 
@@ -42,7 +43,7 @@ _____
 * http://www.integrativegenomics.org/result?id=allCistromeai 4 diseases vs all Cistrome, ai bkg
 * http://www.integrativegenomics.org/result?id=allCistrome - 4 diseases vs. all Cistrome, snp142Common
 * http://www.integrativegenomics.org/result?id=allFantom - 4 diseases vs. all Fantom, snp142Common
-* http://www.integrativegenomics.org/result?id=jm0in9q98e91c28welwx1efz5w9ap74d - mm9 all
+* http://www.integrativegenomics.org/result?id=mm9all
 
 ### BC
 * http://www.integrativegenomics.org/result?id=grweb_DMR-global_vs_encTFBS_clustered_bkgalldmrs
