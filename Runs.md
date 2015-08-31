@@ -32,7 +32,7 @@
 * http://www.integrativegenomics.org/result?id=roadmapChrom15-A
 * http://www.integrativegenomics.org/results_shiny?id=roadmapChrom18 (crashed)
 * http://www.integrativegenomics.org/result?id=roadmapChrom18-A (Errors)
-* http://www.integrativegenomics.org/result?id=6kcw3dde27x181yrrr11c506a6r0mhe9
+* http://www.integrativegenomics.org/result?id=roadmapChrom18-B
 * http://www.integrativegenomics.org/results_shiny?id=roadmapChrom25 (DEGFS stalls on activated progress bar, then nothing, even download, doesn't work. Or, it chokes as others) (strange results, multiple crashes. Some GFs are not run)
 * http://www.integrativegenomics.org/result?id=roadmapChrom25-A
 
