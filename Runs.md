@@ -19,6 +19,10 @@
 * http://www.integrativegenomics.org/result?id=encSegway-A
 * http://www.integrativegenomics.org/results_shiny?id=roadmapDNase_bPk (Complete, but errors in gr_log.txt)
 * http://www.integrativegenomics.org/result?id=roadmapDNase_bPk-A
+* http://www.integrativegenomics.org/result?id=roadmapDNase_gPk-imputed
+* http://www.integrativegenomics.org/result?id=k7gcdvh7tq5mntnvlrhy6tv0waxc929y - roadmapDNase_nPk-imputed
+* http://www.integrativegenomics.org/result?id=roadmapDNase_nPk-processed
+
 * http://www.integrativegenomics.org/results_shiny?id=roadmapHistone_bPk - OK
 * http://www.integrativegenomics.org/results_shiny?id=roadmapHistone_gPk-imputed (DEGFS chokes) (Complete, but errors in gr_log.txt)
 * http://www.integrativegenomics.org/result?id=roadmapHistone_gPk-imputed-A
