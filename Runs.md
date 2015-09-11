@@ -51,10 +51,13 @@ _____
 
 ### BC
 * http://www.integrativegenomics.org/result?id=grweb_DMR-global_vs_encTFBS_clustered_bkgalldmrs
+* http://www.integrativegenomics.org/result?id=grweb_DMR-global_vs_encTFBS_cellspecific_bkgalldmrs
 * http://www.integrativegenomics.org/result?id=grweb_DMR-global_vs_roadmapHistoneBlood_bkgalldmrs
 * http://www.integrativegenomics.org/result?id=grweb_DMR-global_vs_roadmapChrom25Blood_bkgalldmrs
-* http://www.integrativegenomics.org/result?id=grweb_DMR-global_vs_encTFBS_cellspecific_bkgalldmrs
-
+* http://www.integrativegenomics.org/results_shiny?id=grweb_DMR-global-hyperhypo_vs_encTFBS_clustered_bkgalldmrs
+* http://www.integrativegenomics.org/results_shiny?id=grweb_DMR-global-hyperhypo_vs_encTFBS_cellspecific_bkgalldmrs
+* http://www.integrativegenomics.org/results_shiny?id=grweb_DMR-global-hyperhypo_vs_roadmapHistoneBlood_bkgalldmrs
+* http://www.integrativegenomics.org/results_shiny?id=grweb_DMR-global-hyperhypo_vs_roadmapChrom25Blood_bkgalldmrs
 
 
 
