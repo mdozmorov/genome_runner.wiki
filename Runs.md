@@ -58,6 +58,12 @@ _____
 * http://www.integrativegenomics.org/results_shiny?id=grweb_DMR-global-hyperhypo_vs_encTFBS_cellspecific_bkgalldmrs
 * http://www.integrativegenomics.org/results_shiny?id=grweb_DMR-global-hyperhypo_vs_roadmapHistoneBlood_bkgalldmrs
 * http://www.integrativegenomics.org/results_shiny?id=grweb_DMR-global-hyperhypo_vs_roadmapChrom25Blood_bkgalldmrs
+* http://www.integrativegenomics.org/results_shiny?id=grweb_DMR-global-hyperhypo_vs_enhancersall_bkgalldmrs
+* http://www.integrativegenomics.org/results_shiny?id=grweb_DMR-global-hyperhypo_vs_enhancerscellspecific_bkgalldmrs
+* http://www.integrativegenomics.org/results_shiny?id=grweb_DMR-global-hyperhypo_vs_enhancersmisc_bkgalldmrs
+* http://www.integrativegenomics.org/results_shiny?id=grweb_DMR-global-hyperhypo_vs_cistromecistrome_bkgalldmrs
+* http://www.integrativegenomics.org/results_shiny?id=grweb_DMR-global-hyperhypo_vs_cistromeepigenome_bkgalldmrs
+* http://www.integrativegenomics.org/results_shiny?id=grweb_DMR-global-hyperhypo_vs_cistromemotif_bkgalldmrs
 
 
 
